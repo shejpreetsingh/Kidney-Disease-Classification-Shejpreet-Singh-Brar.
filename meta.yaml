@@ -1,0 +1,870 @@
+[2025-11-14 21:09:15,097: INFO: main: Welcome to our logs i am just checking]
+[2025-11-14 21:11:01,750: INFO: main: Welcome to our logs i am just checking]
+[2025-11-15 18:35:03,206: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-15 18:35:03,211: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-15 18:35:03,213: INFO: common: created directory at: artifacts]
+[2025-11-15 18:35:03,215: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-15 18:35:03,216: INFO: 1819018598: Downloading data from https://drive.google.com/uc?id=1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3 into file artifacts/data_ingestion/data.zip]
+[2025-11-15 18:35:55,844: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-15 18:35:55,848: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-15 18:35:55,849: INFO: common: created directory at: artifacts]
+[2025-11-15 18:35:55,852: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-15 18:35:55,853: INFO: 575933778: Downloading data from https://drive.google.com/uc?id=1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3 into file artifacts/data_ingestion/data.zip]
+[2025-11-15 18:39:39,094: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-15 18:39:39,098: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-15 18:39:39,101: INFO: common: created directory at: artifacts]
+[2025-11-15 18:39:39,106: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-15 18:39:39,111: INFO: 575933778: Downloading data from https://drive.google.com/uc?id=1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3 into file artifacts/data_ingestion/data.zip]
+[2025-11-15 18:43:39,027: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-15 18:43:39,029: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-15 18:43:39,031: INFO: common: created directory at: artifacts]
+[2025-11-15 18:43:39,033: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-15 18:43:39,034: INFO: 575933778: Downloading data from https://drive.google.com/file/d/1cJuzLY5w8LX_yfydDkEUUBQRzso8QwLZ/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-15 18:43:42,029: INFO: 575933778: Downloaded data from https://drive.google.com/file/d/1cJuzLY5w8LX_yfydDkEUUBQRzso8QwLZ/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 11:41:21,875: INFO: main: Welcome to our logs i am just checking]
+[2025-11-22 12:27:54,253: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-22 12:27:54,254: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-22 12:27:54,255: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-22 12:27:54,255: INFO: common: created directory at: artifacts]
+[2025-11-22 12:27:54,256: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-22 12:27:54,256: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1cJuzLY5w8LX_yfydDkEUUBQRzso8QwLZ/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 12:27:57,458: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1cJuzLY5w8LX_yfydDkEUUBQRzso8QwLZ/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 12:27:57,484: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-22 12:45:26,628: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-22 12:45:26,630: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-22 12:45:26,631: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-22 12:45:26,631: INFO: common: created directory at: artifacts]
+[2025-11-22 12:45:26,631: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-22 12:45:26,631: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1nQSYUzq0ml6-aHwL9xM1XvK7N1fB2JgB/view?usp=drive_link into file artifacts/data_ingestion/data.zip]
+[2025-11-22 12:45:43,286: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1nQSYUzq0ml6-aHwL9xM1XvK7N1fB2JgB/view?usp=drive_link into file artifacts/data_ingestion/data.zip]
+[2025-11-22 12:45:43,288: ERROR: main: File is not a zip file]
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/main.py", line 9, in <module>
+    data_ingestion.main()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/pipeline/data_ingestion_pipeline.py", line 17, in main
+    data_ingestion.extract_zip_file()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/components/data_ingestion.py", line 42, in extract_zip_file
+    with zipfile.ZipFile(self.config.local_data_file, 'r') as zip_ref:
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/zipfile.py", line 1288, in __init__
+    self._RealGetContents()
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/zipfile.py", line 1355, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+[2025-11-22 12:45:59,504: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-22 12:45:59,505: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-22 12:45:59,506: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-22 12:45:59,506: INFO: common: created directory at: artifacts]
+[2025-11-22 12:45:59,506: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-22 12:45:59,506: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1nQSYUzq0ml6-aHwL9xM1XvK7N1fB2JgB/view?usp=drive_link into file artifacts/data_ingestion/data.zip]
+[2025-11-22 12:46:12,556: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1nQSYUzq0ml6-aHwL9xM1XvK7N1fB2JgB/view?usp=drive_link into file artifacts/data_ingestion/data.zip]
+[2025-11-22 12:46:12,558: ERROR: main: File is not a zip file]
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/main.py", line 9, in <module>
+    data_ingestion.main()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/pipeline/data_ingestion_pipeline.py", line 17, in main
+    data_ingestion.extract_zip_file()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/components/data_ingestion.py", line 42, in extract_zip_file
+    with zipfile.ZipFile(self.config.local_data_file, 'r') as zip_ref:
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/zipfile.py", line 1288, in __init__
+    self._RealGetContents()
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/zipfile.py", line 1355, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+[2025-11-22 12:49:50,604: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-22 12:49:50,606: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-22 12:49:50,607: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-22 12:49:50,607: INFO: common: created directory at: artifacts]
+[2025-11-22 12:49:50,607: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-22 12:49:50,607: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 12:49:57,515: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 12:49:58,358: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-22 13:14:17,333: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-22 13:14:17,336: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-22 13:14:17,338: INFO: common: created directory at: artifacts]
+[2025-11-22 13:15:33,021: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-22 13:15:33,025: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-22 13:15:33,027: INFO: common: created directory at: artifacts]
+[2025-11-22 13:15:33,029: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-22 13:15:40,006: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-22 16:03:53,124: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-22 16:03:53,126: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-22 16:03:53,129: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-22 16:03:53,129: INFO: common: created directory at: artifacts]
+[2025-11-22 16:03:53,130: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-22 16:03:53,130: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 16:04:08,063: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 16:04:09,669: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-22 16:04:09,670: INFO: main: *******************]
+[2025-11-22 16:04:09,670: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-22 16:04:09,670: ERROR: main: name 'PrepareBaseModelTrainingPipeline' is not defined]
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/main.py", line 22, in <module>
+    prepare_base_model = PrepareBaseModelTrainingPipeline()
+NameError: name 'PrepareBaseModelTrainingPipeline' is not defined
+[2025-11-22 17:13:11,571: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-22 17:13:11,573: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-22 17:13:11,575: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-22 17:13:11,575: INFO: common: created directory at: artifacts]
+[2025-11-22 17:13:11,575: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-22 17:13:11,576: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 17:13:29,710: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 17:13:30,481: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-22 17:13:30,481: INFO: main: *******************]
+[2025-11-22 17:13:30,481: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-22 17:13:30,481: ERROR: main: name 'PrepareBaseModelTrainingPipeline' is not defined]
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/main.py", line 22, in <module>
+    prepare_base_model = PrepareBaseModelTrainingPipeline()
+NameError: name 'PrepareBaseModelTrainingPipeline' is not defined
+[2025-11-22 17:15:52,579: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-22 17:15:52,581: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-22 17:15:52,583: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-22 17:15:52,583: INFO: common: created directory at: artifacts]
+[2025-11-22 17:15:52,584: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-22 17:15:52,584: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 17:16:17,087: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-22 17:16:17,856: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-22 17:16:17,856: INFO: main: *******************]
+[2025-11-22 17:16:17,856: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-22 17:16:17,859: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-22 17:16:17,860: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-22 17:16:17,861: INFO: common: created directory at: artifacts]
+[2025-11-22 17:16:17,861: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-22 17:16:18,520: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-22 17:16:18,881: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-23 18:54:10,667: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-23 18:54:10,670: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-23 18:54:10,673: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-23 18:54:10,673: INFO: common: created directory at: artifacts]
+[2025-11-23 18:54:10,673: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-23 18:54:10,674: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-23 18:54:23,778: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-23 18:54:24,772: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-23 18:54:24,773: INFO: main: *******************]
+[2025-11-23 18:54:24,773: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-23 18:54:24,777: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-23 18:54:24,780: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-23 18:54:24,782: INFO: common: created directory at: artifacts]
+[2025-11-23 18:54:24,782: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-23 18:54:25,845: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-23 18:54:26,501: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-23 18:59:15,347: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-23 18:59:15,350: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-23 18:59:15,352: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-23 18:59:15,352: INFO: common: created directory at: artifacts]
+[2025-11-23 18:59:15,352: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-23 18:59:15,353: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-23 18:59:33,055: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-23 18:59:33,845: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-23 18:59:33,845: INFO: main: *******************]
+[2025-11-23 18:59:33,845: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-23 18:59:33,852: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-23 18:59:33,857: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-23 18:59:33,858: INFO: common: created directory at: artifacts]
+[2025-11-23 18:59:33,859: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-23 18:59:34,546: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-23 18:59:34,881: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-23 20:38:18,030: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-23 20:38:18,035: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-23 20:38:18,037: INFO: common: created directory at: artifacts]
+[2025-11-23 20:38:18,039: INFO: common: created directory at: artifacts/training]
+[2025-11-24 01:33:54,827: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-24 01:33:54,832: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:33:54,837: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:33:54,838: INFO: common: created directory at: artifacts]
+[2025-11-24 01:33:54,838: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 01:33:54,838: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-24 01:34:07,205: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-24 01:34:07,968: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-24 01:34:07,968: INFO: main: *******************]
+[2025-11-24 01:34:07,968: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-24 01:34:07,971: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:34:07,973: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:34:07,973: INFO: common: created directory at: artifacts]
+[2025-11-24 01:34:07,974: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-24 01:34:08,724: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-24 01:34:09,308: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-24 01:34:09,309: INFO: main: *******************]
+[2025-11-24 01:34:09,309: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-24 01:34:09,310: ERROR: main: name 'ModelTrainingPipeline' is not defined]
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/main.py", line 36, in <module>
+    model_trainer = ModelTrainingPipeline()
+NameError: name 'ModelTrainingPipeline' is not defined
+[2025-11-24 01:34:34,236: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-24 01:34:34,239: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:34:34,241: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:34:34,241: INFO: common: created directory at: artifacts]
+[2025-11-24 01:34:34,242: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 01:34:34,242: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-24 01:34:45,439: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-24 01:34:46,319: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-24 01:34:46,319: INFO: main: *******************]
+[2025-11-24 01:34:46,319: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-24 01:34:46,323: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:34:46,326: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:34:46,327: INFO: common: created directory at: artifacts]
+[2025-11-24 01:34:46,327: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-24 01:34:47,058: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-24 01:34:47,520: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-24 01:34:47,520: INFO: main: *******************]
+[2025-11-24 01:34:47,520: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-24 01:34:47,520: ERROR: main: name 'ModelTrainingPipeline' is not defined]
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/main.py", line 36, in <module>
+    model_trainer = ModelTrainingPipeline()
+NameError: name 'ModelTrainingPipeline' is not defined
+[2025-11-24 01:38:52,331: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-24 01:38:52,334: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:38:52,336: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:38:52,336: INFO: common: created directory at: artifacts]
+[2025-11-24 01:38:52,337: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 01:38:52,337: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-24 01:41:12,806: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-24 01:41:13,567: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-24 01:41:13,567: INFO: main: *******************]
+[2025-11-24 01:41:13,567: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-24 01:41:13,569: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:41:13,572: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:41:13,572: INFO: common: created directory at: artifacts]
+[2025-11-24 01:41:13,586: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-24 01:41:14,309: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-24 01:41:14,642: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-24 01:41:14,642: INFO: main: *******************]
+[2025-11-24 01:41:14,642: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-24 01:41:14,642: ERROR: main: name 'ModelTrainingPipeline' is not defined]
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/main.py", line 36, in <module>
+    model_trainer = ModelTrainingPipeline()
+NameError: name 'ModelTrainingPipeline' is not defined
+[2025-11-24 01:53:40,966: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-24 01:53:40,969: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:53:40,971: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:53:40,971: INFO: common: created directory at: artifacts]
+[2025-11-24 01:53:40,971: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 01:53:40,972: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-24 01:53:53,643: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-24 01:53:54,248: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-24 01:53:54,248: INFO: main: *******************]
+[2025-11-24 01:53:54,248: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-24 01:53:54,250: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:53:54,252: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:53:54,252: INFO: common: created directory at: artifacts]
+[2025-11-24 01:53:54,254: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-24 01:53:54,821: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-24 01:53:55,258: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-24 01:53:55,258: INFO: main: *******************]
+[2025-11-24 01:53:55,258: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-24 01:53:55,260: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:53:55,262: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:53:55,262: INFO: common: created directory at: artifacts]
+[2025-11-24 01:53:55,262: ERROR: main: name 'os' is not defined]
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/main.py", line 37, in <module>
+    model_trainer.main()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/pipeline/model_training.py", line 17, in main
+    training_config = config.get_training_config()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/config/configuration.py", line 57, in get_training_config
+    training_data = os.path.join(self.config.data_ingestion.unzip_dir, "kidney-ct-scan-image")
+NameError: name 'os' is not defined
+[2025-11-24 01:56:34,804: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-24 01:56:34,807: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:56:34,809: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:56:34,809: INFO: common: created directory at: artifacts]
+[2025-11-24 01:56:34,810: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 01:56:34,810: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-24 01:56:47,695: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-24 01:56:48,330: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-24 01:56:48,330: INFO: main: *******************]
+[2025-11-24 01:56:48,330: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-24 01:56:48,332: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:56:48,334: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:56:48,334: INFO: common: created directory at: artifacts]
+[2025-11-24 01:56:48,334: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-24 01:56:48,963: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-24 01:56:49,277: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-24 01:56:49,277: INFO: main: *******************]
+[2025-11-24 01:56:49,277: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-24 01:56:49,279: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-24 01:56:49,281: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-24 01:56:49,281: INFO: common: created directory at: artifacts]
+[2025-11-24 01:56:49,281: INFO: common: created directory at: artifacts/training]
+[2025-11-24 01:59:05,885: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-11-29 17:45:18,138: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-29 17:45:18,143: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-29 17:45:18,147: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-29 17:45:18,148: INFO: common: created directory at: artifacts]
+[2025-11-29 17:45:18,148: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-29 17:45:18,148: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-29 17:45:34,370: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-29 17:45:35,143: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-29 17:45:35,144: INFO: main: *******************]
+[2025-11-29 17:45:35,145: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-29 17:45:35,152: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-29 17:45:35,154: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-29 17:45:35,155: INFO: common: created directory at: artifacts]
+[2025-11-29 17:45:35,156: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-29 17:45:36,143: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-29 17:45:36,559: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-29 17:45:36,560: INFO: main: *******************]
+[2025-11-29 17:45:36,560: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-29 17:45:36,563: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-29 17:45:36,565: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-29 17:45:36,565: INFO: common: created directory at: artifacts]
+[2025-11-29 17:45:36,566: INFO: common: created directory at: artifacts/training]
+[2025-11-29 17:48:38,547: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-11-30 01:28:31,310: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 01:28:31,352: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 01:28:31,355: INFO: common: created directory at: artifacts]
+[2025-11-30 01:29:44,066: INFO: common: json file saved at: scores.json]
+[2025-11-30 01:29:53,943: WARNING: save: Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 14). These functions will not be directly callable after loading.]
+[2025-11-30 01:29:55,104: INFO: builder_impl: Assets written to: /tmp/tmpkd6z9eef/model/data/model/assets]
+[2025-11-30 16:49:18,312: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-30 16:49:18,315: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 16:49:18,318: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 16:49:18,319: INFO: common: created directory at: artifacts]
+[2025-11-30 16:49:18,320: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-30 16:49:18,321: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 16:49:33,396: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 16:49:34,016: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-30 16:49:34,016: INFO: main: *******************]
+[2025-11-30 16:49:34,016: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-30 16:49:34,019: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 16:49:34,020: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 16:49:34,020: INFO: common: created directory at: artifacts]
+[2025-11-30 16:49:34,021: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-30 16:49:34,816: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-30 16:49:35,143: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-30 16:49:35,143: INFO: main: *******************]
+[2025-11-30 16:49:35,143: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-30 16:49:35,146: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 16:49:35,147: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 16:49:35,148: INFO: common: created directory at: artifacts]
+[2025-11-30 16:49:35,148: INFO: common: created directory at: artifacts/training]
+[2025-11-30 16:52:00,821: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-11-30 16:52:00,821: INFO: main: *******************]
+[2025-11-30 16:52:00,822: INFO: main: >>>>>> stage Evaluation stage started <<<<<<]
+[2025-11-30 16:52:00,829: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 16:52:00,831: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 16:52:00,832: INFO: common: created directory at: artifacts]
+[2025-11-30 16:52:46,856: INFO: common: json file saved at: scores.json]
+[2025-11-30 16:52:46,858: INFO: common: json file saved at: scores.json]
+[2025-11-30 16:52:46,858: INFO: main: >>>>>> stage Evaluation stage completed <<<<<<
+
+x==========x]
+[2025-11-30 17:03:34,618: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-30 17:03:34,622: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 17:03:34,624: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 17:03:34,625: INFO: common: created directory at: artifacts]
+[2025-11-30 17:03:34,625: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-30 17:03:34,625: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 17:04:18,157: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 17:04:18,758: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-30 17:04:18,759: INFO: main: *******************]
+[2025-11-30 17:04:18,759: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-30 17:04:18,761: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 17:04:18,763: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 17:04:18,763: INFO: common: created directory at: artifacts]
+[2025-11-30 17:04:18,764: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-30 17:04:19,320: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-30 17:04:19,898: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-30 17:04:19,899: INFO: main: *******************]
+[2025-11-30 17:04:19,899: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-30 17:04:19,903: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 17:04:19,906: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 17:04:19,907: INFO: common: created directory at: artifacts]
+[2025-11-30 17:04:19,907: INFO: common: created directory at: artifacts/training]
+[2025-11-30 17:06:50,147: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-11-30 17:06:50,147: INFO: main: *******************]
+[2025-11-30 17:06:50,148: INFO: main: >>>>>> stage Evaluation stage started <<<<<<]
+[2025-11-30 17:06:50,153: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 17:06:50,159: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 17:06:50,160: INFO: common: created directory at: artifacts]
+[2025-11-30 17:07:30,628: INFO: common: json file saved at: scores.json]
+[2025-11-30 17:07:30,629: INFO: common: json file saved at: scores.json]
+[2025-11-30 17:07:30,629: INFO: main: >>>>>> stage Evaluation stage completed <<<<<<
+
+x==========x]
+[2025-11-30 18:07:09,399: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-30 18:07:09,409: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 18:07:09,414: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 18:07:09,414: INFO: common: created directory at: artifacts]
+[2025-11-30 18:07:09,415: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-30 18:07:09,415: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 18:07:23,648: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 18:07:25,101: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-30 18:07:25,101: INFO: main: *******************]
+[2025-11-30 18:07:25,101: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-30 18:07:25,122: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 18:07:25,129: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 18:07:25,130: INFO: common: created directory at: artifacts]
+[2025-11-30 18:07:25,130: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-30 18:07:26,965: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-30 18:07:27,832: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-30 18:07:27,833: INFO: main: *******************]
+[2025-11-30 18:07:27,833: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-30 18:07:27,859: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 18:07:27,875: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 18:07:27,876: INFO: common: created directory at: artifacts]
+[2025-11-30 18:07:27,877: INFO: common: created directory at: artifacts/training]
+[2025-11-30 18:14:30,576: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-11-30 18:14:30,577: INFO: main: *******************]
+[2025-11-30 18:14:30,577: INFO: main: >>>>>> stage Evaluation stage started <<<<<<]
+[2025-11-30 18:14:30,582: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 18:14:30,587: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 18:14:30,587: INFO: common: created directory at: artifacts]
+[2025-11-30 18:15:11,031: INFO: common: json file saved at: scores.json]
+[2025-11-30 18:15:11,031: INFO: common: json file saved at: scores.json]
+[2025-11-30 18:15:11,031: INFO: main: >>>>>> stage Evaluation stage completed <<<<<<
+
+x==========x]
+[2025-11-30 19:03:19,042: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-30 19:03:19,045: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 19:03:19,047: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 19:03:19,047: INFO: common: created directory at: artifacts]
+[2025-11-30 19:03:19,048: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-30 19:03:19,048: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 19:03:39,863: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 19:03:40,786: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-30 19:03:40,786: INFO: main: *******************]
+[2025-11-30 19:03:40,787: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-30 19:03:40,789: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 19:03:40,792: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 19:03:40,793: INFO: common: created directory at: artifacts]
+[2025-11-30 19:03:40,793: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-30 19:03:41,504: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-30 19:03:42,133: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-30 19:03:42,134: INFO: main: *******************]
+[2025-11-30 19:03:42,134: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-30 19:03:42,144: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 19:03:42,152: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 19:03:42,154: INFO: common: created directory at: artifacts]
+[2025-11-30 19:03:42,155: INFO: common: created directory at: artifacts/training]
+[2025-11-30 19:12:07,712: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-11-30 19:12:07,713: INFO: main: *******************]
+[2025-11-30 19:12:07,714: INFO: main: >>>>>> stage Evaluation stage started <<<<<<]
+[2025-11-30 19:12:07,730: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 19:12:07,742: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 19:12:07,744: INFO: common: created directory at: artifacts]
+[2025-11-30 19:12:52,024: INFO: common: json file saved at: scores.json]
+[2025-11-30 19:12:52,028: INFO: common: json file saved at: scores.json]
+[2025-11-30 19:12:52,029: INFO: main: >>>>>> stage Evaluation stage completed <<<<<<
+
+x==========x]
+[2025-11-30 19:21:24,933: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-30 19:21:24,939: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 19:21:24,944: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 19:21:24,945: INFO: common: created directory at: artifacts]
+[2025-11-30 19:21:24,946: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-30 19:21:24,946: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 19:21:40,045: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 19:21:40,630: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-30 19:21:40,630: INFO: main: *******************]
+[2025-11-30 19:21:40,631: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-30 19:21:40,633: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 19:21:40,634: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 19:21:40,634: INFO: common: created directory at: artifacts]
+[2025-11-30 19:21:40,635: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-30 19:21:41,208: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-30 19:21:41,750: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-30 19:21:41,750: INFO: main: *******************]
+[2025-11-30 19:21:41,750: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-30 19:21:41,754: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 19:21:41,758: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 19:21:41,758: INFO: common: created directory at: artifacts]
+[2025-11-30 19:21:41,759: INFO: common: created directory at: artifacts/training]
+[2025-11-30 19:29:44,611: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-11-30 19:29:44,612: INFO: main: *******************]
+[2025-11-30 19:29:44,612: INFO: main: >>>>>> stage Evaluation stage started <<<<<<]
+[2025-11-30 19:29:44,618: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 19:29:44,626: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 19:29:44,627: INFO: common: created directory at: artifacts]
+[2025-11-30 19:31:07,427: INFO: common: json file saved at: scores.json]
+[2025-11-30 19:31:07,429: INFO: common: json file saved at: scores.json]
+[2025-11-30 19:31:09,253: WARNING: save: Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 14). These functions will not be directly callable after loading.]
+[2025-11-30 19:31:09,895: INFO: builder_impl: Assets written to: /tmp/tmpm00qw_ok/model/data/model/assets]
+[2025-11-30 19:31:16,989: ERROR: main: No module named 'distutils._modified']
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/main.py", line 51, in <module>
+    model_evalution.main()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/pipeline/model_evaluation_pipeline.py", line 20, in main
+    evaluation.log_into_mlflow()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/components/model_evaluation.py", line 79, in log_into_mlflow
+    mlflow.keras.log_model(self.model, "model")
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/tensorflow/__init__.py", line 222, in log_model
+    return Model.log(
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/models/model.py", line 552, in log
+    mlflow.tracking.fluent.log_artifacts(local_path, mlflow_model.artifact_path)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/tracking/fluent.py", line 817, in log_artifacts
+    MlflowClient().log_artifacts(run_id, local_dir, artifact_path)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/tracking/client.py", line 1069, in log_artifacts
+    self._tracking_client.log_artifacts(run_id, local_dir, artifact_path)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/tracking/_tracking_service/client.py", line 448, in log_artifacts
+    self._get_artifact_repo(run_id).log_artifacts(local_dir, artifact_path)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/store/artifact/local_artifact_repo.py", line 58, in log_artifacts
+    dir_util.copy_tree(src=local_dir, dst=artifact_dir, preserve_mode=0, preserve_times=0)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/setuptools/_distutils/dir_util.py", line 150, in copy_tree
+    return list(itertools.chain.from_iterable(map(copy_one, names)))
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/setuptools/_distutils/dir_util.py", line 192, in _copy_one
+    file_util.copy_file(
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/setuptools/_distutils/file_util.py", line 104, in copy_file
+    from distutils._modified import newer
+ModuleNotFoundError: No module named 'distutils._modified'
+[2025-11-30 20:10:29,910: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 20:10:29,915: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 20:10:29,917: INFO: common: created directory at: artifacts]
+[2025-11-30 20:11:31,381: INFO: common: json file saved at: scores.json]
+[2025-11-30 20:11:34,079: WARNING: save: Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 14). These functions will not be directly callable after loading.]
+[2025-11-30 20:11:35,076: INFO: builder_impl: Assets written to: /tmp/tmpkxm_7s3c/model/data/model/assets]
+[2025-11-30 20:27:05,333: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 20:27:05,341: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 20:27:05,346: INFO: common: created directory at: artifacts]
+[2025-11-30 20:28:05,424: INFO: common: json file saved at: scores.json]
+[2025-11-30 20:28:10,406: WARNING: save: Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 14). These functions will not be directly callable after loading.]
+[2025-11-30 20:28:11,471: INFO: builder_impl: Assets written to: /tmp/tmpt4yst_l3/model/data/model/assets]
+[2025-11-30 20:43:16,104: WARNING: connectionpool: Retrying (Retry(total=4, connect=5, read=5, redirect=5, status=5)) after connection broken by 'SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2436)')': /mshabbirali48/Kidney-Disease-Classification.mlflow/api/2.0/mlflow-artifacts/artifacts/8f53014a740b4f389f8334f9c3ef731b/887a30e0a1744078a9b99a00b62f981d/artifacts/model/data/model/variables/variables.data-00000-of-00001]
+[2025-11-30 20:44:40,014: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-11-30 20:44:40,017: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 20:44:40,020: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 20:44:40,021: INFO: common: created directory at: artifacts]
+[2025-11-30 20:44:40,021: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-30 20:44:40,022: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 20:44:58,910: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-11-30 20:44:59,790: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-11-30 20:44:59,791: INFO: main: *******************]
+[2025-11-30 20:44:59,791: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-11-30 20:44:59,795: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 20:44:59,798: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 20:44:59,798: INFO: common: created directory at: artifacts]
+[2025-11-30 20:44:59,799: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-11-30 20:45:00,594: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-11-30 20:45:01,409: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-11-30 20:45:01,409: INFO: main: *******************]
+[2025-11-30 20:45:01,409: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-11-30 20:45:01,423: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 20:45:01,433: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 20:45:01,434: INFO: common: created directory at: artifacts]
+[2025-11-30 20:45:01,435: INFO: common: created directory at: artifacts/training]
+[2025-11-30 20:59:55,036: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-11-30 20:59:55,037: INFO: main: *******************]
+[2025-11-30 20:59:55,038: INFO: main: >>>>>> stage Evaluation stage started <<<<<<]
+[2025-11-30 20:59:55,058: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-11-30 20:59:55,068: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-11-30 20:59:55,069: INFO: common: created directory at: artifacts]
+[2025-11-30 21:00:55,711: INFO: common: json file saved at: scores.json]
+[2025-11-30 21:00:55,717: INFO: common: json file saved at: scores.json]
+[2025-11-30 21:01:01,864: WARNING: save: Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 14). These functions will not be directly callable after loading.]
+[2025-11-30 21:01:03,359: INFO: builder_impl: Assets written to: /tmp/tmpx2t12wix/model/data/model/assets]
+[2025-11-30 21:03:10,229: INFO: main: >>>>>> stage Evaluation stage completed <<<<<<
+
+x==========x]
+[2025-12-01 16:16:16,696: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-12-01 16:16:16,699: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 16:16:16,702: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 16:16:16,702: INFO: common: created directory at: artifacts]
+[2025-12-01 16:16:16,703: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-12-01 16:16:16,703: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-12-01 16:16:27,645: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-12-01 16:16:28,383: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-12-01 16:16:28,383: INFO: main: *******************]
+[2025-12-01 16:16:28,383: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-12-01 16:16:28,386: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 16:16:28,388: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 16:16:28,389: INFO: common: created directory at: artifacts]
+[2025-12-01 16:16:28,389: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-12-01 16:16:29,162: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-12-01 16:16:29,760: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-12-01 16:16:29,761: INFO: main: *******************]
+[2025-12-01 16:16:29,761: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-12-01 16:16:29,783: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 16:16:29,803: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 16:16:29,805: INFO: common: created directory at: artifacts]
+[2025-12-01 16:16:29,807: INFO: common: created directory at: artifacts/training]
+[2025-12-01 16:18:55,208: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-12-01 16:18:55,208: INFO: main: *******************]
+[2025-12-01 16:18:55,209: INFO: main: >>>>>> stage Evaluation stage started <<<<<<]
+[2025-12-01 16:18:55,216: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 16:18:55,222: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 16:18:55,223: INFO: common: created directory at: artifacts]
+[2025-12-01 16:20:17,993: INFO: common: json file saved at: scores.json]
+[2025-12-01 16:20:17,995: INFO: common: json file saved at: scores.json]
+[2025-12-01 16:20:20,585: WARNING: save: Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 14). These functions will not be directly callable after loading.]
+[2025-12-01 16:20:21,442: INFO: builder_impl: Assets written to: /tmp/tmprsy9smv2/model/data/model/assets]
+[2025-12-01 16:20:31,420: ERROR: main: No module named 'distutils._modified']
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/main.py", line 51, in <module>
+    model_evalution.main()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/pipeline/model_evaluation_pipeline.py", line 20, in main
+    evaluation.log_into_mlflow()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/components/model_evaluation.py", line 74, in log_into_mlflow
+    mlflow.keras.log_model(self.model, "model")
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/tensorflow/__init__.py", line 222, in log_model
+    return Model.log(
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/models/model.py", line 552, in log
+    mlflow.tracking.fluent.log_artifacts(local_path, mlflow_model.artifact_path)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/tracking/fluent.py", line 817, in log_artifacts
+    MlflowClient().log_artifacts(run_id, local_dir, artifact_path)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/tracking/client.py", line 1069, in log_artifacts
+    self._tracking_client.log_artifacts(run_id, local_dir, artifact_path)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/tracking/_tracking_service/client.py", line 448, in log_artifacts
+    self._get_artifact_repo(run_id).log_artifacts(local_dir, artifact_path)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/mlflow/store/artifact/local_artifact_repo.py", line 58, in log_artifacts
+    dir_util.copy_tree(src=local_dir, dst=artifact_dir, preserve_mode=0, preserve_times=0)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/setuptools/_distutils/dir_util.py", line 150, in copy_tree
+    return list(itertools.chain.from_iterable(map(copy_one, names)))
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/setuptools/_distutils/dir_util.py", line 192, in _copy_one
+    file_util.copy_file(
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/setuptools/_distutils/file_util.py", line 104, in copy_file
+    from distutils._modified import newer
+ModuleNotFoundError: No module named 'distutils._modified'
+[2025-12-01 16:38:45,200: INFO: data_ingestion_pipeline: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-12-01 16:38:45,202: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 16:38:45,205: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 16:38:45,206: INFO: common: created directory at: artifacts]
+[2025-12-01 16:38:45,207: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-12-01 16:38:45,207: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-12-01 16:38:57,651: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-12-01 16:38:58,878: INFO: data_ingestion_pipeline: > stage Data Ingestion stage completed <
+
+x=x]
+[2025-12-01 16:39:09,659: INFO: prepare_base_model_pipeline: *******************]
+[2025-12-01 16:39:09,659: INFO: prepare_base_model_pipeline: >>>>>> stage Prepare base model started <<<<<<]
+[2025-12-01 16:39:09,669: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 16:39:09,673: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 16:39:09,674: INFO: common: created directory at: artifacts]
+[2025-12-01 16:39:09,675: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-12-01 16:39:11,578: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-12-01 16:39:11,925: INFO: prepare_base_model_pipeline: > stage Prepare base model completed <<
+
+x=x]
+[2025-12-01 16:39:18,781: INFO: model_training: *******************]
+[2025-12-01 16:39:18,781: INFO: model_training: >>>>>> stage Training started <<<<<<]
+[2025-12-01 16:39:18,789: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 16:39:18,793: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 16:39:18,794: INFO: common: created directory at: artifacts]
+[2025-12-01 16:39:18,795: INFO: common: created directory at: artifacts/training]
+[2025-12-01 16:44:06,252: INFO: model_training: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-12-01 16:44:18,050: INFO: model_evaluation_pipeline: *******************]
+[2025-12-01 16:44:18,050: INFO: model_evaluation_pipeline: >>>>>> stage Evaluation stage started <<<<<<]
+[2025-12-01 16:44:18,054: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 16:44:18,056: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 16:44:18,057: INFO: common: created directory at: artifacts]
+[2025-12-01 16:45:29,319: INFO: common: json file saved at: scores.json]
+[2025-12-01 16:45:29,319: INFO: common: json file saved at: scores.json]
+[2025-12-01 16:45:29,320: INFO: model_evaluation_pipeline: >>>>>> stage Evaluation stage completed <<<<<<
+
+x==========x]
+[2025-12-01 17:14:07,143: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.33.143.178:8080]
+[2025-12-01 17:14:07,143: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-12-01 17:14:13,200: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 17:14:13] "GET / HTTP/1.1" 200 -]
+[2025-12-01 17:14:45,580: ERROR: app: Exception on /predict [POST]]
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask_cors/decorator.py", line 121, in wrapped_function
+    resp = make_response(f(*args, **kwargs))
+  File "/home/shabbir/Kidney-Disease-Classification/app.py", line 44, in predictRoute
+    result = clApp.classifier.predict()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/pipeline/prediction.py", line 16, in predict
+    model = load_model(os.path.join("model", "model.h5"))
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/keras/saving/saving_api.py", line 212, in load_model
+    return legacy_sm_saving_lib.load_model(
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/keras/utils/traceback_utils.py", line 70, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/keras/saving/legacy/save.py", line 230, in load_model
+    raise IOError(
+OSError: No file or directory found at model/model.h5
+[2025-12-01 17:14:45,589: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 17:14:45] "[35m[1mPOST /predict HTTP/1.1[0m" 500 -]
+[2025-12-01 18:30:47,547: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.33.143.178:8080]
+[2025-12-01 18:30:47,547: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-12-01 18:30:52,510: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:30:52] "GET / HTTP/1.1" 200 -]
+[2025-12-01 18:31:04,778: ERROR: app: Exception on /predict [POST]]
+Traceback (most recent call last):
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/flask_cors/decorator.py", line 121, in wrapped_function
+    resp = make_response(f(*args, **kwargs))
+  File "/home/shabbir/Kidney-Disease-Classification/app.py", line 44, in predictRoute
+    result = clApp.classifier.predict()
+  File "/home/shabbir/Kidney-Disease-Classification/src/cnnClassifier/pipeline/prediction.py", line 16, in predict
+    model = load_model(os.path.join("model", "model.h5"))
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/keras/saving/saving_api.py", line 212, in load_model
+    return legacy_sm_saving_lib.load_model(
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/keras/utils/traceback_utils.py", line 70, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "/home/shabbir/Kidney-Disease-Classification/kidney/lib/python3.10/site-packages/keras/saving/legacy/save.py", line 230, in load_model
+    raise IOError(
+OSError: No file or directory found at model/model.h5
+[2025-12-01 18:31:04,794: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:31:04] "[35m[1mPOST /predict HTTP/1.1[0m" 500 -]
+[2025-12-01 18:35:01,185: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:35:01] "GET / HTTP/1.1" 200 -]
+[2025-12-01 18:35:10,017: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:35:10] "POST /predict HTTP/1.1" 200 -]
+[2025-12-01 18:36:06,870: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:36:06] "GET / HTTP/1.1" 200 -]
+[2025-12-01 18:36:27,656: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:36:27] "POST /predict HTTP/1.1" 200 -]
+[2025-12-01 18:36:47,090: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:36:47] "POST /predict HTTP/1.1" 200 -]
+[2025-12-01 18:36:51,148: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:36:51] "POST /predict HTTP/1.1" 200 -]
+[2025-12-01 18:36:53,202: WARNING: polymorphic_function: 5 out of the last 5 calls to <function Model.make_predict_function.<locals>.predict_function at 0x734c8c4a1900> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.]
+[2025-12-01 18:36:53,430: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:36:53] "POST /predict HTTP/1.1" 200 -]
+[2025-12-01 18:36:59,652: WARNING: polymorphic_function: 6 out of the last 6 calls to <function Model.make_predict_function.<locals>.predict_function at 0x734c8c4a2830> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.]
+[2025-12-01 18:36:59,661: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:36:59] "POST /predict HTTP/1.1" 200 -]
+[2025-12-01 18:37:13,437: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:37:13] "POST /predict HTTP/1.1" 200 -]
+[2025-12-01 18:39:12,687: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:39:12] "POST /predict HTTP/1.1" 200 -]
+[2025-12-01 18:39:57,917: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.33.143.178:8080]
+[2025-12-01 18:39:57,917: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-12-01 18:40:02,890: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:40:02] "GET / HTTP/1.1" 200 -]
+[2025-12-01 18:40:13,712: INFO: _internal: 127.0.0.1 - - [01/Dec/2025 18:40:13] "POST /predict HTTP/1.1" 200 -]
+[2025-12-01 19:13:07,462: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-12-01 19:13:07,464: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 19:13:07,466: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 19:13:07,466: INFO: common: created directory at: artifacts]
+[2025-12-01 19:13:07,466: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-12-01 19:13:07,466: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-12-01 19:13:17,837: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1SmGsbUUP26z7xJFbIfvLkjw8gMtP-FaX/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-12-01 19:13:18,482: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-12-01 19:13:18,483: INFO: main: *******************]
+[2025-12-01 19:13:18,483: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2025-12-01 19:13:18,485: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 19:13:18,487: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 19:13:18,487: INFO: common: created directory at: artifacts]
+[2025-12-01 19:13:18,487: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-12-01 19:13:19,181: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2025-12-01 19:13:19,711: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2025-12-01 19:13:19,712: INFO: main: *******************]
+[2025-12-01 19:13:19,712: INFO: main: >>>>>> stage Training started <<<<<<]
+[2025-12-01 19:13:19,728: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 19:13:19,734: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 19:13:19,735: INFO: common: created directory at: artifacts]
+[2025-12-01 19:13:19,736: INFO: common: created directory at: artifacts/training]
+[2025-12-01 19:52:31,451: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2025-12-01 19:52:31,453: INFO: main: *******************]
+[2025-12-01 19:52:31,453: INFO: main: >>>>>> stage Evaluation stage started <<<<<<]
+[2025-12-01 19:52:31,460: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-12-01 19:52:31,464: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-01 19:52:31,465: INFO: common: created directory at: artifacts]
+[2025-12-01 19:53:05,738: INFO: common: json file saved at: scores.json]
+[2025-12-01 19:53:05,739: INFO: common: json file saved at: scores.json]
+[2025-12-01 19:53:05,739: INFO: main: >>>>>> stage Evaluation stage completed <<<<<<
+
+x==========x]
